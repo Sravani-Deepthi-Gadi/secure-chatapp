@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "username": "user1",
+      "password_hash": "sha256_hash_here"
+    },
+    {
+      "username": "user2",
+      "password_hash": "sha256_hash_here"
+    },
+    {
+      "username": "user1",
+      "password_hash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+    },
+    {
+      "username": "user2",
+      "password_hash": "89e01536ac207279409d4de1e5253e01f4a1769e696db0d6062ca9b8f56767c8"
+    }
+  ]
+}

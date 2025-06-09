@@ -1,0 +1,20 @@
+# 🔐 Secure Chat App (TCP Encrypted Messaging)
+
+## Overview
+
+This project is a Secure Chat Application built using Python. It supports end-to-end encrypted messaging between clients and server using hybrid cryptography: RSA for secure AES key exchange and AES for message encryption.
+
+## Features
+
+- 🔑 RSA + AES based end-to-end encryption
+- 👥 User login authentication using password hashing
+- 💬 Real-time encrypted text chat
+- 📝 Encrypted chat logging (saved to disk)
+- 📦 Modular Python code for easy expansion
+
+## Getting Started
+
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/yourusername/secure-chat-app.git
+   cd secure-chat-app
